@@ -1,0 +1,364 @@
+
+/* =========================
+   NAVBAR
+========================= */
+
+#navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffcd28;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #252321;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #FC362B;
+}
+
+#navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #FFD700;
+    left: 0;
+    bottom: -7px;
+    transition: width 0.3s ease;
+}
+
+#navbar a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================
+   ABOUT ME SECTION
+========================= */
+
+.aboutme-section {
+    background-color: #FFFFFF;
+    min-height: 200vh;
+    padding: 30px 70px;
+    color: #252321;
+}
+
+/* Main Container */
+
+.about-container {
+    display: flex;
+    background-color: #EEECE7;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    padding: 50px;
+    max-width: 1500px;
+    margin: 0px;
+}
+
+/* Left Side */
+
+.about-left {
+    flex: 1;
+}
+
+.headingaboutme {
+    color: #FC362B;
+    font-family: 'Chivo', sans-serif;
+    font-size: 100px;
+    margin: 0;
+}
+
+.myprofile img {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 1px solid rgba(37, 35, 33, 0.2);
+}
+
+/* Right Side */
+
+.about-right {
+    flex: 1;
+}
+
+.about-right h2 {
+    font-size: 38px;
+    font-family: 'Chivo', sans-serif;
+    margin-top: 110px;
+    color: #252321;
+}
+
+.about-subtitle {
+    color: #FC362B;
+    letter-spacing: 3px;
+    font-size: 15px;
+    margin: 0px 0px 10px 4px;
+}
+
+.about-description {
+    color: #45413C;
+    width: 100%;
+    max-width: none;
+    font-size: 14px;
+    line-height: 1.8;
+    padding-right: 0px;
+    margin-left: 4px;
+    margin-bottom: 0px;
+}
+
+/* Location */
+
+.location-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 0px;
+}
+
+.location-info p {
+    color: #252321;
+    margin-top: 10px;
+}
+
+.location-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(15px);
+    margin-top: 0px;
+}
+
+.location-box i {
+    font-size: 22px;
+    color: #FC362B;
+}
+
+/* Download Button */
+
+.download-btn {
+    margin-top: 0px;
+    padding: 14px 35px;
+    background: #ffdc30;
+    color: #0a0909;
+    border: 1px solid #ffdc30;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.download-btn:hover {
+    background: #1f1919;
+    color: #FFFFFF;
+    border-color: #FC362B;
+}
+
+
+/* =========================
+   EDUCATION, INTERESTS AND SKILLS
+========================= */
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 80px;
+    width: 100%;
+}
+
+/* Common Cards */
+
+.details-card {
+    padding: 25px;
+    background: #EEECE7;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(37, 35, 33, 0.12);
+    border-radius: 15px;
+    color: #252321;
+    min-height: 250px;
+}
+
+/* Card Headings */
+
+.details-card h2 {
+    font-size: 23px;
+    margin-bottom: 25px;
+    color: #252321;
+    font-family: 'Chivo', sans-serif;
+}
+
+.details-card h2 i {
+    color: #FC362B;
+    margin-right: 8px;
+}
+
+/* Education */
+
+.education-section h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+    color: #252321;
+}
+
+.education-section p {
+    color: #45413C;
+    line-height: 1.8;
+}
+
+/* Interests */
+
+.interest-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    color: #252321;
+    font-size: 15px;
+}
+
+.interest-item i {
+    color: #FC362B;
+    font-size: 18px;
+    width: 22px;
+}
+
+/* Skills */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-items: center;
+    align-items: center;
+}
+
+.skills-container i {
+    font-size: 45px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    color: #252321;
+}
+
+.skills-container i:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 8px #FFD700);
+}
+
+/* Card Hover */
+
+.details-card {
+    transition: 0.3s ease;
+}
+
+.details-card:hover {
+    transform: translateY(-5px);
+    border-color: #FC362B;
+}
+
+
+/* =========================
+   MORE ABOUT ME SECTION
+========================= */
+
+.more-about {
+    width: 100%;
+    margin-top: 100px;
+    background-color: #FFFFFF;
+}
+
+.more-about-heading {
+    font-family: 'Chivo', sans-serif;
+    font-size: 42px;
+    color: #FC362B;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Rectangle Boxes */
+
+.about-info-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    padding: 35px 40px;
+    margin-bottom: 25px;
+
+    background: #EEECE7;
+    border: 1px solid rgba(37, 35, 33, 0.12);
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(37, 35, 33, 0.08);
+    transition: 0.3s ease;
+}
+
+.about-info-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(252, 54, 43, 0.10);
+    border-color: #FC362B;
+}
+
+/* Icons */
+
+.about-icon {
+    min-width: 65px;
+    height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 215, 0, 0.15);
+    border-radius: 12px;
+}
+
+.about-icon i {
+    font-size: 28px;
+    color: #FC362B;
+}
+
+/* Content */
+
+.about-info-content h3 {
+    font-family: 'Chivo', sans-serif;
+    font-size: 25px;
+    color: #252321;
+    margin-bottom: 15px;
+}
+
+.about-info-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #45413C;
+    margin: 0;
+}

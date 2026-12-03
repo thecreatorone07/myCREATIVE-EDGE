@@ -1,0 +1,400 @@
+
+/* =========================
+   1. GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: 'Chivo', sans-serif;
+    color: #252321;
+}
+
+/* =========================
+   2. NAVBAR
+========================= */
+
+.projects-header {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+#navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffcd28;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #252321;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #FC362B;
+}
+
+#navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #FFD700;
+    left: 0;
+    bottom: -7px;
+    transition: width 0.3s ease;
+}
+
+#navbar a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================
+   3. PROJECTS INTRO SECTION
+========================= */
+
+.projects-page {
+    width: 100%;
+    min-height: 350px;
+    padding: 65px 20px 0px 20px;
+    background-color: #EEECE7;
+}
+
+.project-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.project-heading {
+    text-align: center;
+    font-style: bold;
+}
+
+.project-heading h1 {
+    color: #050404b4;
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.project-tagline {
+    color: #ff0404;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.project-description {
+    max-width: 900px;
+    margin: auto;
+    font-style: italic;
+    color: #55514C;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* =========================
+   4. PROJECT SHOWCASE
+========================= */
+
+.project-showcase {
+    width: 100%;
+    padding: 100px;
+    background-color: #FFFFFF;
+}
+
+.project-list {
+    max-width: 1500px;
+    margin-right: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* =========================
+   5. PROJECT CARD
+========================= */
+
+.project-card {
+    width: 100%;
+    background-color: #EEECE7;
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(37, 35, 33, 0.10);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(37, 35, 33, 0.15);
+}
+
+/* =========================
+   6. FULL WIDTH PROJECT IMAGE
+========================= */
+
+.project-image {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.03);
+}
+
+/* =========================
+   7. PROJECT CONTENT
+========================= */
+
+.project-content {
+    padding: 35px 40px;
+}
+
+.project-title h2{
+   color: #2e2b2bd6;
+    font-size:22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin: 30px 0px 10px 30px;
+    text-shadow: 0 1px 1px rgba(37, 35, 33, 0.45);
+}
+
+.project-content p {
+    color: #45413C;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   8. PROJECT FEATURES
+========================= */
+
+.project-content h4 {
+    color: #252321;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 20px 0 12px;
+}
+
+.project-content ul {
+    padding-left: 22px;
+    margin-bottom: 25px;
+}
+
+.project-content ul li {
+    color: #45413C;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 5px;
+}
+
+/* =========================
+   9. TECHNOLOGY TAGS
+========================= */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 25px;
+}
+
+.project-tech span {
+    background-color: #252321;
+    color: #FFD700;
+
+    padding: 9px 17px;
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================
+   10. PROJECT LINKS
+========================= */
+
+.project-links {
+    margin-top: 20px;
+}
+
+.project-links a {
+    display: inline-block;
+    text-decoration: none;
+
+    background-color: #252321;
+    color: #FFFFFF;
+
+    padding: 12px 25px;
+    border-radius: 6px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.project-links a:hover {
+    background-color: #FC362B;
+    color: #FFFFFF;
+}
+
+/* =========================
+   11. LET'S CONNECT SECTION
+========================= */
+
+.project-contact {
+    background-color: #EEECE7;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.project-contact h2 {
+    color: #FC362B;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.project-contact p {
+    color: #45413C;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.project-contact a {
+    display: inline-block;
+    text-decoration: none;
+
+    background-color: #252321;
+    color: #FFFFFF;
+
+    padding: 15px 40px;
+    border-radius: 7px;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.project-contact a:hover {
+    background-color: #FC362B;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    #navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .projects-page {
+        padding: 45px 6%;
+    }
+
+    .project-heading h3 {
+        font-size: 36px;
+    }
+
+    .project-showcase {
+        padding: 45px 5%;
+    }
+
+    .project-image {
+        height: 250px;
+    }
+
+    .project-content {
+        padding: 25px;
+    }
+
+    .project-title {
+        font-size: 25px;
+    }
+
+    .project-contact h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .project-image {
+        height: 200px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-heading h3 {
+        font-size: 32px;
+    }
+}
